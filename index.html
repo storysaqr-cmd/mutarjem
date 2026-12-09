@@ -170,7 +170,7 @@ function render(){
   var s=cur();
   if(!s.entries.length){
     var h=document.createElement("div"); h.className="hint";
-    h.innerHTML="<b>اكتب اللي عايز تقوله</b>وهتلاقي الترجمة تحته على طول.<br>تقدر كمان تدوس 🎤 وتتكلم، أو 📋 تلزق كلام من واتساب وتترجمه.";
+    h.innerHTML="<b>اكتب اللي عايز تقوله</b>وهتلاقي الترجمة تحته على طول.<br>تقدر كمان تدوس 🎤 وتتكلم، أو 📋 تلزق كلام من واتساب وتترجمه.<br><br>ولو جالك كلام على واتساب: دوس مطوّل على الرسالة ← مشاركة ← المترجم، وهتلاقيها مترجمة على طول.";
     box.appendChild(h);
     return;
   }
@@ -355,7 +355,7 @@ function histSheet(){
   });
   wrap.appendChild(all);
   var note=document.createElement("p"); note.className="note";
-  note.textContent="كل الكلام محفوظ على الموبايل نفسه بس، مفيش حاجة بتترفع لأي مكان. على الآيفون: زرار المشاركة ← إضافة إلى الشاشة الرئيسية.";
+  note.textContent="كل الكلام محفوظ على الموبايل نفسه بس، مفيش حاجة بتترفع لأي مكان. على الآيفون: زرار المشاركة ← إضافة إلى الشاشة الرئيسية (الآيفون مش بيدعم زرار المشاركة جوه واتساب، فاستخدم 📋).";
   wrap.appendChild(note);
   openSheet(wrap);
 }
